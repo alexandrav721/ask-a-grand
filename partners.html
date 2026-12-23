@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%231F4436%22/%3E%3Ctext x=%2232%22 y=%2246%22 font-family=%22Georgia%22 font-size=%2240%22 text-anchor=%22middle%22 fill=%22%23FFFDF8%22%3EG%3C/text%3E%3C/svg%3E">
+<title>Ask a Grand partner kit</title>
+<meta name="description" content="How your library, senior center or congregation can host Ask a Grand: a free way for people 65+ to share stories, recipes and skills with families.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Libre+Caslon+Display&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+  .kit-hero { padding: 56px 0 40px; border-bottom: 1px solid var(--line); }
+  .kit-hero h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); }
+  .kit { display: grid; gap: 48px; padding: 48px 0 80px; }
+  .kit h2 { font-size: 2rem; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 28px; }
+  .card.sage { background: var(--sage); border: 0; }
+  .card.gold { background: var(--marigold-soft); border: 0; }
+  .two { display: grid; gap: 22px; }
+  @media (min-width: 860px) { .two { grid-template-columns: 1fr 1fr; } }
+  .runsheet { list-style: none; padding: 0; margin: 0; }
+  .runsheet li { display: grid; grid-template-columns: 5.5rem 1fr; gap: 14px; padding: 12px 0; border-bottom: 1px dashed var(--line); }
+  .runsheet b { font-family: var(--display); font-weight: 400; font-size: 1.15rem; color: var(--bottle); }
+  .script { white-space: pre-wrap; font-family: var(--body); background: var(--paper); border-left: 4px solid var(--marigold); padding: 16px 20px; margin: 0; border-radius: 6px; }
+  .copy-btn { margin-top: 12px; }
+  .weeks { counter-reset: w; list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; }
+  .weeks li { counter-increment: w; background: #fff; border-radius: 16px; padding: 22px 24px; border: 1px solid var(--line); }
+  .weeks li::before { content: "Week " counter(w); display: block; font-family: var(--display); color: var(--bottle); font-size: 1.4rem; margin-bottom: 6px; }
+  .weeks p { margin: 0; color: var(--muted); }
+  @media (min-width: 860px) { .weeks { grid-template-columns: repeat(4, 1fr); } }
+  @media print { .nav, .noprint, .foot { display: none; } .card { break-inside: avoid; } body { font-size: 14px; } }
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="wordmark" href="index.html">Ask a Grand<span>.</span></a>
+    <nav class="nav-links" aria-label="Sections"><a href="#event">Story hour</a><a href="#scripts">What to say</a><a href="#month">First month</a></nav>
+    
+  </div>
+</header>
+<main>
+<section class="kit-hero">
+  <div class="wrap">
+    <h1>Partner kit</h1>
+    <p style="font-size:1.2rem;max-width:40em" class="muted">For libraries, senior centers, places of worship and anyone who already brings older people and young families into the same room. Ask a Grand is free, and hosting costs you a room and a bulletin board.</p>
+  </div>
+</section>
+
+<div class="wrap kit">
+  <section class="two" aria-labelledby="whatH">
+    <div>
+      <h2 id="whatH">What Ask a Grand is, in one breath</h2>
+      <p>A website and app, free to join, where people 65 and older ("Grands") list what they're good at, such as stories, recipes, homework help, mending, garden advice or simply good company, and families book them. Grands set their own price or volunteer. Families pay in the app after the session, and Ask a Grand keeps 10% to pay for safety checks.</p>
+      <p>Every Grand and every family verifies their ID and signs a respect pledge, Grands are background checked, first sessions happen on video or in a public place, and a parent stays with any child.</p>
+    </div>
+    <div class="card sage">
+      <h3>What's in it for your members</h3>
+      <ul style="padding-left:1.1em;margin:0">
+        <li>Purpose and a reason to get out of the house. Social disconnection carries a health risk the U.S. Surgeon General compares to smoking up to 15 cigarettes a day (<a href="https://www.hhs.gov/sites/default/files/surgeon-general-social-connection-advisory.pdf">2023 advisory</a>).</li>
+        <li>A little income, on their terms, paid safely through the app. No cash at the door, no Venmo requests from strangers.</li>
+        <li>Free, ready-made programming for your calendar.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="event" aria-labelledby="evH">
+    <h2 id="evH">Host a Grand Story Hour</h2>
+    <p class="muted" style="max-width:40em">Our starter event. It works in a library children's room, a fellowship hall or a senior center lounge. Two or three Grands, eight to fifteen families, one hour.</p>
+    <div class="two">
+      <div class="card">
+        <h3>Run of show</h3>
+        <ul class="runsheet">
+          <li><b>0:00</b><span>Welcome. Parents sit with their kids. Name tags for everyone, with Grands' tags in a different color.</span></li>
+          <li><b>0:05</b><span>Each Grand introduces themselves in one sentence: name, what they did, what they love.</span></li>
+          <li><b>0:10</b><span>Story circles: kids pick a Grand and sit with them. Each Grand reads or tells a story, 15 minutes.</span></li>
+          <li><b>0:25</b><span>Switch circles once.</span></li>
+          <li><b>0:40</b><span>Snack and chat. Kids ask "what was it like when you were little?"</span></li>
+          <li><b>0:50</b><span>Families who'd like more can request a Grand on Ask a Grand right there. Set up a table with a volunteer to help.</span></li>
+        </ul>
+      </div>
+      <div class="card gold">
+        <h3>What you'll need</h3>
+        <ul style="padding-left:1.1em">
+          <li>A room with chairs in small circles</li>
+          <li>Name tags in two colors</li>
+          <li>Picture books, or Grands bring their own</li>
+          <li>A simple snack and water</li>
+          <li>Printed "Become a Grand" flyers for the board</li>
+          <li>One volunteer (a teen works well) to help families and Grands sign up</li>
+        </ul>
+        <h3 style="margin-top:20px">Safety, the simple version</h3>
+        <ul style="padding-left:1.1em;margin:0">
+          <li>Parents stay in the room the whole time.</li>
+          <li>Grands and staff never take a child anywhere alone.</li>
+          <li>No money changes hands at the event.</li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:20px" class="muted">Variations that work the same way: a <strong>recipe afternoon</strong> (demonstration, no stove needed), a <strong>mending clinic</strong> (bring one thing that needs fixing), and a <strong>homework club</strong> after school.</p>
+  </section>
+
+  <section id="scripts" aria-labelledby="scH">
+    <h2 id="scH">What to say</h2>
+    <div class="two">
+      <div class="card">
+        <h3>To an activity director or librarian</h3>
+        <pre class="script" id="s1">Hi, I'm ___, and I'm starting Ask a Grand here in ___. It's a website, free to join, where people 65 and older offer things like story time, recipes and homework help to local families, and get paid safely through the app if they choose to.
+
+We'd love to host a free "Grand Story Hour" in your space one afternoon this month. We bring the Grands, the flyers and a volunteer. You'd get a ready-made program and a chance for your members to meet young families.
+
+Could I drop by for ten minutes this week to show you?</pre>
+        <button class="btn btn-ghost btn-sm copy-btn noprint" data-copy="s1">Copy this</button>
+      </div>
+      <div class="card">
+        <h3>To a possible Grand</h3>
+        <pre class="script" id="s2">You know how you're the one everyone calls for the pie recipe, or the one the kids beg for another story? There are families nearby who don't have a grandparent close by and would love an hour of exactly that.
+
+Ask a Grand lets you list what you're good at and set your own price, or do it for free. Families pay through the app, so you never handle cash or share bank details, and everyone you meet has verified their ID. You can start on video from your armchair, and your son or daughter can get a copy of every booking.
+
+Want me to help you set it up? It takes about ten minutes.</pre>
+        <button class="btn btn-ghost btn-sm copy-btn noprint" data-copy="s2">Copy this</button>
+      </div>
+      <div class="card">
+        <h3>For a parents' Facebook group or newsletter</h3>
+        <pre class="script" id="s3">Free Grand Story Hour at ___ on ___ at ___.
+
+Three local Grands (all 65+, background checked) will read and tell stories to kids ages 3 to 9. Parents stay with their kids. Snacks after.
+
+No sign-up needed for the event. If your kids love it, you can book a Grand for a story over video later. Every Grand and every family on Ask a Grand verifies their ID and signs a respect pledge.</pre>
+        <button class="btn btn-ghost btn-sm copy-btn noprint" data-copy="s3">Copy this</button>
+      </div>
+      <div class="card">
+        <h3>To a local reporter</h3>
+        <pre class="script" id="s4">Story idea: retired teachers, machinists and grandmothers in ___ are being booked for story time, recipes and homework help through Ask a Grand, a local site where both Grands and families verify their ID and sign a respect pledge.
+
+We'd love to introduce you to ___ (age __), a retired ___ whose bookings ___. Nearly one in five Americans over 65 is still working or looking for work (BLS, 2025), and 64% of workers over 50 say they've seen age discrimination (AARP). This is one small answer.
+
+Happy to set up a visit at our next Grand Story Hour on ___.</pre>
+        <button class="btn btn-ghost btn-sm copy-btn noprint" data-copy="s4">Copy this</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="month" aria-labelledby="moH">
+    <h2 id="moH">The first month in a new town</h2>
+    <p class="muted" style="max-width:42em">We start with Grands, because a family who finds no one nearby doesn't come back. The goal by day 30 is 20 Grands, 40 families, 25 sessions and 5 families who book a second time.</p>
+    <ol class="weeks">
+      <li><p>Pick one town. List every library branch, senior center, Area Agency on Aging and large congregation within five miles. Visit in person. Land two hosts.</p></li>
+      <li><p>Two "Become a Grand" coffee mornings. Take each Grand's photo in good light and write their profile with them. Each founding Grand invites one friend. No bookings yet.</p></li>
+      <li><p>Open to families with three public events: a story hour, a recipe afternoon and a mending clinic. Post in parent groups and school newsletters. Ask every family to book a second session.</p></li>
+      <li><p>Pitch the local paper and TV with one human story. Post short videos of Grands and tag the hosts. Help grandkids set up their grandparents. Review: what got booked, and where people heard about us.</p></li>
+    </ol>
+    <p class="small muted" style="margin-top:16px">This plan borrows from how neighborhood networks have launched: start in one small place and win the harder side first (Andrew Chen, <em>The Cold Start Problem</em>; Nextdoor's one-neighborhood start).</p>
+  </section>
+
+  <section class="card sage" aria-labelledby="ctH">
+    <h2 id="ctH">Ready to host?</h2>
+    <p>Add your organization to the list, and we'll be in touch to plan a first event.</p>
+    <a class="btn btn-primary" href="index.html?who=partner#join">Join as a partner</a>
+    <a class="btn btn-ghost" href="flyer.html" style="margin-left:8px">Print the flyer</a>
+  </section>
+</div>
+</main>
+<footer class="foot"><div class="wrap"><p>Ask a Grand is a free prototype. Nothing on this page is legal or financial advice. Check your organization's own policies for events with children.</p></div></footer>
+<script>
+document.querySelectorAll("[data-copy]").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var t = document.getElementById(b.dataset.copy).textContent;
+    (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () { b.textContent = "Copied"; }, function () { b.textContent = "Select the text to copy"; });
+    setTimeout(function () { b.textContent = "Copy this"; }, 2500);
+  });
+});
+</script>
+</body>
+</html>

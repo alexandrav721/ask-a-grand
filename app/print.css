@@ -1,0 +1,8 @@
+.topbar, .tabbar, .no-print, #toast { display: none !important; }
+main { padding: 0 !important; max-width: none; }
+body { background: #fff; }
+
+.no-print { display: none !important; }
+.kbook { display: block; }
+.kpage { box-shadow: none; border-radius: 0; break-after: page; page-break-after: always; min-height: 90vh; padding: 40px; }
+.kcover { background: #fff; }

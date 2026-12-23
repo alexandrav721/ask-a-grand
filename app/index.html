@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%231F4436%22/%3E%3Ctext x=%2232%22 y=%2246%22 font-family=%22Georgia%22 font-size=%2240%22 text-anchor=%22middle%22 fill=%22%23FFFDF8%22%3EG%3C/text%3E%3C/svg%3E">
+<title>Ask a Grand app</title>
+<meta name="description" content="Book a 65+ storyteller, cook, tutor or mender. Everyone verifies who they are, and every payment goes through the app.">
+<meta name="theme-color" content="#1F4436">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ask a Grand">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Libre+Caslon+Display&family=Caveat:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Libre+Caslon+Display&family=Caveat:wght@600&display=swap"></noscript>
+<link rel="stylesheet" href="styles.css?v=34">
+<link rel="stylesheet" href="print.css?v=34" media="print">
+</head>
+<body>
+<a href="#main" class="sr-only">Skip to content</a>
+<header class="topbar">
+  <a class="wordmark" href="#/">Ask a Grand<span class="dot">.</span></a>
+  <nav class="topnav" id="topnav" aria-label="Main"></nav>
+  <div class="top-actions">
+    <button class="icon-btn" data-act="cycleText" aria-label="Change text size"><span aria-hidden="true" style="font-family:var(--display);font-size:1.15rem">Aa</span></button>
+  </div>
+</header>
+<main id="main" tabindex="-1"></main>
+<nav class="tabbar" id="tabbar" aria-label="Main" hidden></nav>
+<script src="data.js?v=34"></script>
+<script src="experts.js?v=34"></script>
+<script src="photos.js?v=34"></script>
+<script src="app.js?v=34"></script>
+<script>if ("serviceWorker" in navigator && location.protocol === "https:") { try { navigator.serviceWorker.register("sw.js").catch(function () {}); } catch (e) {} }</script>
+</body>
+</html>
